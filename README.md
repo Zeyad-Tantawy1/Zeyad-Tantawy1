@@ -159,7 +159,7 @@ LinkedIn
 https://www.linkedin.com/in/zeyad-tantawy-6a5859314/
 
 Email  
-zeyadtantawy@gmail.com
+zeyadtantawy1@gmail.com
 
 GitHub  
 https://github.com/Zeyad-Tantawy1
