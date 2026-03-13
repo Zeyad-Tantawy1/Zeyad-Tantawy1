@@ -1,165 +1,110 @@
-# Zeyad Tantawy
+<div align="center">
 
-AI and Embedded Software Engineer working at the intersection of machine learning, embedded platforms, and system-level software.  
-My work focuses on building intelligent systems that operate close to hardware and integrate with real-world devices.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Zeyad%20Tantawy&fontSize=50&fontColor=ffffff"/>
 
----
+### AI & Embedded Software Engineer
 
-## Profile
+Building intelligent systems where **machine learning meets embedded platforms and low-level system software.**
 
-Technical areas of interest:
+<br>
 
-- Artificial Intelligence and Machine Learning
-- Embedded Software Development
-- Embedded Linux Systems
-- Software Engineering
-- Computer Networking
-- Network Security
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/zeyad-tantawy-6a5859314/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)](https://github.com/Zeyad-Tantawy1)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square\&logo=gmail\&logoColor=white)](mailto:zeyadtantawy@gmail.com)
+[![Cisco](https://img.shields.io/badge/Cisco_Certified-1BA0D7?style=flat-square\&logo=cisco\&logoColor=white)](#)
 
----
-
-## Technology Stack
-
-Programming Languages  
-C | Embedded C | C++ | Python | Java
-
-Embedded Systems  
-AVR Microcontrollers | Embedded C | Peripheral Drivers | Real-Time Embedded Applications
-
-Embedded Linux  
-Linux-based Embedded Systems | Yocto Project | QEMU | Raspberry Pi 5
-
-Artificial Intelligence  
-Machine Learning | Computer Vision | Natural Language Processing | Data Mining
-
-Frameworks and Tools  
-TensorFlow | Scikit-learn | Qt (C++) | Linux Development Environment
-
-IoT Platforms  
-ESP32 | Connected Embedded Devices
-
-Networking  
-Networking Fundamentals | TCP/IP | Network Communication | Network Security
+</div>
 
 ---
 
-## Embedded Systems Experience
+## $ whoami
 
-Development of low-level embedded applications using Embedded C on microcontroller platforms.
+```c
+/* engineer_profile.h */
 
-Experience includes implementation and integration of peripheral interfaces such as:
+#define NAME "Zeyad Tantawy"
+#define ROLE "AI & Embedded Software Engineer"
+#define LOCATION "Cairo, Egypt"
 
-- UART
-- SPI
-- I2C
-- ADC
-- Timers
-- PWM
-
-Focused on writing efficient firmware and building structured embedded software modules.
+const char* focus =
+"AI systems, embedded software, and edge computing.";
+```
 
 ---
 
-## Embedded Linux
+## $ tech_stack
 
-Experience working with Linux-based embedded environments including system configuration, development, and testing.
+### Languages
 
-Technologies used include:
+![C](https://img.shields.io/badge/C-00599C?style=flat-square\&logo=c\&logoColor=white)
+![Embedded C](https://img.shields.io/badge/Embedded_C-003B57?style=flat-square\&logo=c\&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square\&logo=cplusplus\&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square\&logo=openjdk\&logoColor=white)
 
-- Yocto Project for building embedded Linux distributions
-- QEMU for virtualization and development environments
-- Raspberry Pi platforms for embedded Linux experimentation
-- Qt framework for building graphical applications on embedded Linux
+### Embedded Systems
 
----
+![AVR](https://img.shields.io/badge/AVR_MCU-EF2B2D?style=flat-square)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square\&logo=espressif\&logoColor=white)
+![Interfaces](https://img.shields.io/badge/UART_SPI_I2C_ADC_PWM-555?style=flat-square)
 
-## Artificial Intelligence
+### Embedded Linux
 
-Development of machine learning models using the Python ecosystem.
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square\&logo=linux\&logoColor=black)
+![Yocto](https://img.shields.io/badge/Yocto_Project-4E9D2D?style=flat-square)
+![QEMU](https://img.shields.io/badge/QEMU-FF6600?style=flat-square)
+![Qt](https://img.shields.io/badge/Qt_C++-41CD52?style=flat-square\&logo=qt\&logoColor=white)
 
-Areas explored include:
+### Artificial Intelligence
 
-- Computer Vision
-- Natural Language Processing
-- Data Mining
-- Model Training and Evaluation
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square\&logo=tensorflow\&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square\&logo=scikit-learn\&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square\&logo=opencv\&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square\&logo=numpy\&logoColor=white)
 
-Libraries and frameworks used include TensorFlow and Scikit-learn.
+### Networking
 
----
-
-## Software Engineering
-
-Application of software engineering principles for building maintainable and structured systems.
-
-Topics include:
-
-- Object-Oriented Programming (OOP)
-- Software Design Patterns
-- C++ Application Development
-- Java Programming
-- Cross-platform application development using Qt
+![TCP/IP](https://img.shields.io/badge/TCP/IP-0078D4?style=flat-square)
+![Network Security](https://img.shields.io/badge/Network_Security-1BA0D7?style=flat-square\&logo=cisco\&logoColor=white)
 
 ---
 
-## Networking and Security
+## $ projects
 
-Background in computer networking and network security.
+<div align="center">
 
-Areas studied include:
+[![Smart Door](https://github-readme-stats.vercel.app/api/pin/?username=Zeyad-Tantawy1\&repo=Samrt-Door-Recognition-System\&theme=tokyonight\&hide_border=true)](https://github.com/Zeyad-Tantawy1/Samrt-Door-Recognition-System)
 
-- Network protocols
-- TCP/IP fundamentals
-- System-level communication
-- Network security concepts
+[![Spam Detection](https://github-readme-stats.vercel.app/api/pin/?username=Zeyad-Tantawy1\&repo=Engish_Arabic_Emali_Spam_Detection\&theme=tokyonight\&hide_border=true)](https://github.com/Zeyad-Tantawy1/Engish_Arabic_Emali_Spam_Detection)
 
-Completed networking and network security training and obtained certification from Cisco.
+</div>
 
 ---
 
-## Current Focus
+## $ github_stats
 
-Currently expanding knowledge in:
+<div align="center">
 
-- Embedded Linux systems
-- AI deployment on embedded and edge devices
-- Intelligent IoT systems
-- Embedded software architecture
+<img src="https://github-readme-stats.vercel.app/api?username=Zeyad-Tantawy1&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zeyad-Tantawy1&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
 
----
-
-## Featured Projects
-
-### Smart Door Recognition System
-AI-powered face recognition door system using YOLOv5, Dlib, and OpenCV.  
-https://github.com/Zeyad-Tantawy1/Samrt-Door-Recognition-System
-
-### English–Arabic Email Spam Detection
-Multilingual spam and phishing detection system using classical machine learning models (Logistic Regression, Random Forest, SVM, Naive Bayes, KNN) and deep learning models (LSTM, GRU, CNN).  
-https://github.com/Zeyad-Tantawy1/Engish_Arabic_Emali_Spam_Detection
-
-### Clinical Note Analysis System
-Admin dashboard for managing and analyzing clinical notes.  
-Technologies: PHP, HTML, CSS.  
-https://github.com/Zeyad-Tantawy1/Clinical_Note_Analysis
-
-### Digital Rock Segmentation
-Image segmentation and detection of digital rock images using Python and OpenCV.  
-https://github.com/Zeyad-Tantawy1/Digital_Rock_segmentation
-
-### Healthcare Test Results Classification
-Machine learning models for healthcare test results classification and prediction.  
-https://github.com/Zeyad-Tantawy1/Healthcare-test-results-classification-using-Machine-Learning
+</div>
 
 ---
 
-## Connect
+## $ current_focus
 
-LinkedIn  
-https://www.linkedin.com/in/zeyad-tantawy-6a5859314/
+```
+Embedded Linux systems
+Edge AI deployment
+Embedded software architecture
+Intelligent IoT systems
+```
 
-Email  
-zeyadtantawy1@gmail.com
+---
 
-GitHub  
-https://github.com/Zeyad-Tantawy1
+<div align="center">
+
+silicon meets intelligence
+
+</div>
