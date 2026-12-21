@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Zeyad%20Tantawy&fontSize=52&fontColor=ffffff&desc=AI%20%E2%80%A2%20Embedded%20Linux%20%E2%80%A2%20Robotics&descSize=18&descAlignY=72"/>
-
-<a href="https://github.com/Zeyad-Tantawy1">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2C9FBF&center=true&vCenter=true&width=640&lines=AI+%26+Machine+Learning+Engineer;Embedded+Linux+%E2%80%A2+Yocto+%E2%80%A2+Qt6;Robotics+Software+%E2%80%A2+ROS+2+%E2%80%A2+Nav2;Bringing+AI+to+real+hardware" alt="Typing SVG"/>
-</a>
+<img src="assets/header.svg" width="100%" alt="Zeyad Tantawy — AI Engineer · Embedded Linux · Robotics"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zeyad-tantawy-6a5859314/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zeyadtantawy1@gmail.com)
@@ -153,6 +149,6 @@ next  ▸ Edge AI: running trained models on embedded Linux and robots
 **Let's build something intelligent that runs on real hardware.** 🤝<br/>
 [LinkedIn](https://www.linkedin.com/in/zeyad-tantawy-6a5859314/) · [Email](mailto:zeyadtantawy1@gmail.com)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=110&section=footer"/>
+<img src="assets/footer.svg" width="100%" alt="Thanks for visiting"/>
 
 </div>

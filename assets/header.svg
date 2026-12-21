@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Zeyad Tantawy — AI · Embedded Linux · Robotics">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b16"/>
+      <stop offset="0.55" stop-color="#0d1630"/>
+      <stop offset="1" stop-color="#121a3a"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.5" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#e879f9"/>
+      <animate attributeName="x1" values="0;-1;0" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;2;1" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="trace" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0.45"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#e879f9" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#e879f9" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94a3b8" fill-opacity="0.12"/>
+    </pattern>
+    <clipPath id="card"><rect x="0" y="0" width="1200" height="360" rx="22"/></clipPath>
+    <!-- typing masks for the 3 terminal lines -->
+    <clipPath id="t1"><rect x="72" y="214" height="22" width="0">
+      <animate attributeName="width" values="0;0;470;470;470" keyTimes="0;0.04;0.22;0.95;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="t2"><rect x="72" y="240" height="22" width="0">
+      <animate attributeName="width" values="0;0;330;330;330" keyTimes="0;0.30;0.45;0.95;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="t3"><rect x="72" y="266" height="22" width="0">
+      <animate attributeName="width" values="0;0;460;460;460" keyTimes="0;0.55;0.75;0.95;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="360" fill="url(#bg)"/>
+    <rect width="1200" height="360" fill="url(#dots)"/>
+    <!-- soft glows -->
+    <circle cx="930" cy="170" r="210" fill="url(#glow)">
+      <animate attributeName="r" values="190;225;190" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1130" cy="40" r="170" fill="url(#glow2)"/>
+    <!-- scan line -->
+    <rect x="0" y="0" width="1200" height="2" fill="#22d3ee" opacity="0.18">
+      <animate attributeName="y" values="-4;364" dur="7s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="1" y="1" width="1198" height="358" rx="22" fill="none" stroke="#334155" stroke-opacity="0.8"/>
+
+  <!-- ===== left: identity ===== -->
+  <text x="60" y="88" font-family="'Fira Code','JetBrains Mono',Consolas,monospace" font-size="15" fill="#64748b" letter-spacing="3">// HELLO, WORLD — I'M</text>
+  <text x="56" y="148" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="62" font-weight="800" fill="url(#name)" letter-spacing="1">Zeyad Tantawy</text>
+  <text x="60" y="184" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="21" fill="#cbd5e1">
+    AI Engineer <tspan fill="#22d3ee">•</tspan> Embedded Linux <tspan fill="#a78bfa">•</tspan> Robotics (ROS 2)
+  </text>
+
+  <!-- terminal -->
+  <g>
+    <rect x="56" y="196" width="520" height="132" rx="12" fill="#020617" fill-opacity="0.75" stroke="#1e293b"/>
+    <circle cx="74" cy="208" r="4" fill="#f87171"/><circle cx="88" cy="208" r="4" fill="#fbbf24"/><circle cx="102" cy="208" r="4" fill="#34d399"/>
+    <g font-family="'Fira Code','JetBrains Mono',Consolas,monospace" font-size="14.5">
+      <text x="72" y="231" clip-path="url(#t1)"><tspan fill="#34d399">$</tspan><tspan fill="#e2e8f0"> ros2 launch nav_robot_bringup navigation.launch.py</tspan></text>
+      <text x="72" y="257" clip-path="url(#t2)"><tspan fill="#34d399">$</tspan><tspan fill="#e2e8f0"> bitbake core-image-minimal</tspan><tspan fill="#64748b">  ✓ done</tspan></text>
+      <text x="72" y="283" clip-path="url(#t3)"><tspan fill="#34d399">$</tspan><tspan fill="#e2e8f0"> python detect.py --model yolov5-face</tspan><tspan fill="#64748b">  ✓</tspan></text>
+    </g>
+    <rect x="72" y="296" width="9" height="16" fill="#22d3ee">
+      <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+    <text x="90" y="309" font-family="'Fira Code','JetBrains Mono',Consolas,monospace" font-size="13" fill="#64748b">bringing AI to real hardware_</text>
+  </g>
+
+  <!-- ===== right: chip + neural net + lidar ===== -->
+  <g stroke="url(#trace)" stroke-width="2" fill="none">
+    <path id="p1" d="M 870 180 H 800 V 110 H 740"/>
+    <path id="p2" d="M 870 200 H 790 V 250 H 730"/>
+    <path id="p3" d="M 990 170 H 1040 L 1080 120"/>
+    <path id="p4" d="M 990 210 H 1050 L 1085 255"/>
+    <path id="p5" d="M 930 140 V 80 H 980"/>
+    <path id="p6" d="M 930 250 V 300 H 860"/>
+  </g>
+  <!-- signals travelling along the traces -->
+  <g fill="#22d3ee">
+    <circle r="3.5"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
+    <circle r="3.5"><animateMotion dur="3.1s" repeatCount="indefinite" begin="0.6s"><mpath href="#p2"/></animateMotion></circle>
+    <circle r="3.5" fill="#e879f9"><animateMotion dur="2.2s" repeatCount="indefinite" begin="0.3s"><mpath href="#p3"/></animateMotion></circle>
+    <circle r="3.5" fill="#e879f9"><animateMotion dur="2.8s" repeatCount="indefinite" begin="1s"><mpath href="#p4"/></animateMotion></circle>
+    <circle r="3"><animateMotion dur="2s" repeatCount="indefinite" begin="0.2s"><mpath href="#p5"/></animateMotion></circle>
+    <circle r="3" fill="#a78bfa"><animateMotion dur="2.6s" repeatCount="indefinite" begin="0.9s"><mpath href="#p6"/></animateMotion></circle>
+  </g>
+
+  <!-- microcontroller chip -->
+  <g>
+    <g stroke="#475569" stroke-width="3">
+      <line x1="890" y1="140" x2="890" y2="128"/><line x1="910" y1="140" x2="910" y2="128"/><line x1="950" y1="140" x2="950" y2="128"/><line x1="970" y1="140" x2="970" y2="128"/>
+      <line x1="890" y1="250" x2="890" y2="262"/><line x1="910" y1="250" x2="910" y2="262"/><line x1="950" y1="250" x2="950" y2="262"/><line x1="970" y1="250" x2="970" y2="262"/>
+      <line x1="870" y1="160" x2="858" y2="160"/><line x1="870" y1="230" x2="858" y2="230"/>
+      <line x1="990" y1="190" x2="1002" y2="190"/><line x1="990" y1="230" x2="1002" y2="230"/>
+    </g>
+    <rect x="870" y="140" width="120" height="110" rx="12" fill="#0f172a" stroke="#22d3ee" stroke-width="2">
+      <animate attributeName="stroke-opacity" values="1;0.45;1" dur="2.5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="930" y="190" text-anchor="middle" font-family="'Fira Code','JetBrains Mono',Consolas,monospace" font-size="18" font-weight="700" fill="#e2e8f0">AI</text>
+    <text x="930" y="212" text-anchor="middle" font-family="'Fira Code','JetBrains Mono',Consolas,monospace" font-size="11" fill="#64748b">EDGE · MCU</text>
+    <circle cx="884" cy="154" r="3" fill="#34d399"><animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- neural network (left of chip) -->
+  <g stroke="#818cf8" stroke-opacity="0.35" stroke-width="1.2">
+    <line x1="660" y1="95" x2="740" y2="110"/><line x1="660" y1="95" x2="730" y2="250"/>
+    <line x1="660" y1="175" x2="740" y2="110"/><line x1="660" y1="175" x2="730" y2="250"/>
+    <line x1="660" y1="255" x2="740" y2="110"/><line x1="660" y1="255" x2="730" y2="250"/>
+    <line x1="660" y1="95" x2="700" y2="175"/><line x1="660" y1="255" x2="700" y2="175"/><line x1="700" y1="175" x2="740" y2="110"/><line x1="700" y1="175" x2="730" y2="250"/>
+  </g>
+  <g fill="#0f172a" stroke="#818cf8" stroke-width="2">
+    <circle cx="660" cy="95" r="9"><animate attributeName="fill" values="#0f172a;#818cf8;#0f172a" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="660" cy="175" r="9"><animate attributeName="fill" values="#0f172a;#818cf8;#0f172a" dur="3s" begin="0.5s" repeatCount="indefinite"/></circle>
+    <circle cx="660" cy="255" r="9"><animate attributeName="fill" values="#0f172a;#818cf8;#0f172a" dur="3s" begin="1s" repeatCount="indefinite"/></circle>
+    <circle cx="700" cy="175" r="10"><animate attributeName="fill" values="#0f172a;#22d3ee;#0f172a" dur="3s" begin="1.4s" repeatCount="indefinite"/></circle>
+    <circle cx="740" cy="110" r="9"><animate attributeName="fill" values="#0f172a;#22d3ee;#0f172a" dur="3s" begin="1.8s" repeatCount="indefinite"/></circle>
+    <circle cx="730" cy="250" r="9"><animate attributeName="fill" values="#0f172a;#22d3ee;#0f172a" dur="3s" begin="2.1s" repeatCount="indefinite"/></circle>
+  </g>
+  <text x="700" y="312" text-anchor="middle" font-family="'Fira Code','JetBrains Mono',Consolas,monospace" font-size="11" fill="#64748b" letter-spacing="2">MODEL</text>
+
+  <!-- robot with rotating lidar (right) -->
+  <g transform="translate(1100,185)">
+    <circle r="62" fill="none" stroke="#e879f9" stroke-opacity="0.15"/>
+    <circle r="42" fill="none" stroke="#e879f9" stroke-opacity="0.2" stroke-dasharray="4 6"/>
+    <g>
+      <path d="M0 0 L62 -14 A64 64 0 0 1 62 14 Z" fill="#e879f9" fill-opacity="0.28"/>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="3s" repeatCount="indefinite"/>
+    </g>
+    <rect x="-20" y="-15" width="40" height="30" rx="7" fill="#0f172a" stroke="#e879f9" stroke-width="2"/>
+    <circle cx="0" cy="0" r="6" fill="#e879f9"/>
+    <circle cx="-26" cy="-26" r="2.5" fill="#f472b6"><animate attributeName="opacity" values="0;1;0" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="30" cy="20" r="2.5" fill="#f472b6"><animate attributeName="opacity" values="0;1;0" dur="3s" begin="1.2s" repeatCount="indefinite"/></circle>
+    <circle cx="-34" cy="18" r="2.5" fill="#f472b6"><animate attributeName="opacity" values="0;1;0" dur="3s" begin="2s" repeatCount="indefinite"/></circle>
+  </g>
+  <text x="1100" y="312" text-anchor="middle" font-family="'Fira Code','JetBrains Mono',Consolas,monospace" font-size="11" fill="#64748b" letter-spacing="2">ROBOT</text>
+  <text x="930" y="312" text-anchor="middle" font-family="'Fira Code','JetBrains Mono',Consolas,monospace" font-size="11" fill="#64748b" letter-spacing="2">HARDWARE</text>
+</svg>
