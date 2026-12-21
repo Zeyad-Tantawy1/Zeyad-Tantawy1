@@ -79,6 +79,7 @@ const char* focus =
 
 <div align="center">
 
+[![ROS2-Autonomous-Navigation-Nav2](https://github-readme-stats.vercel.app/api/pin/?username=Zeyad-Tantawy1&repo=ROS2-Autonomous-Navigation-Nav2&theme=tokyonight&hide_border=true)](https://github.com/Zeyad-Tantawy1/ROS2-Autonomous-Navigation-Nav2)
 [![Smart-Door-Recognition-System](https://github-readme-stats.vercel.app/api/pin/?username=Zeyad-Tantawy1&repo=Smart-Door-Recognition-System&theme=tokyonight&hide_border=true)](https://github.com/Zeyad-Tantawy1/Smart-Door-Recognition-System)
 [![English-Arabic-Email-Spam-Detection](https://github-readme-stats.vercel.app/api/pin/?username=Zeyad-Tantawy1&repo=English-Arabic-Email-Spam-Detection&theme=tokyonight&hide_border=true)](https://github.com/Zeyad-Tantawy1/English-Arabic-Email-Spam-Detection)
 [![Heart-Disease-ML-Pipeline-Prediction-Clustering-Visualization](https://github-readme-stats.vercel.app/api/pin/?username=Zeyad-Tantawy1&repo=Heart-Disease-ML-Pipeline-Prediction-Clustering-Visualization&theme=tokyonight&hide_border=true)](https://github.com/Zeyad-Tantawy1/Heart-Disease-ML-Pipeline-Prediction-Clustering-Visualization)
@@ -91,6 +92,7 @@ const char* focus =
 | Area | Highlights |
 |---|---|
 | 🤖 **AI / ML** | [Smart Door](https://github.com/Zeyad-Tantawy1/Smart-Door-Recognition-System) (YOLOv5-face + face recognition + Telegram alerts) · [Email Spam Detection](https://github.com/Zeyad-Tantawy1/English-Arabic-Email-Spam-Detection) (English & Arabic, up to 98.8%) · [Heart Disease Pipeline](https://github.com/Zeyad-Tantawy1/Heart-Disease-ML-Pipeline-Prediction-Clustering-Visualization) (Streamlit app) · [Digital Rock Classification](https://github.com/Zeyad-Tantawy1/Digital_Rock_segmentation) (53 rock types) · [Hand Gestures CNN](https://github.com/Zeyad-Tantawy1/Hand-Gesture-Recognition) (99.1%) |
+| 🦾 **Robotics** | [Autonomous Navigation](https://github.com/Zeyad-Tantawy1/ROS2-Autonomous-Navigation-Nav2) (SLAM Toolbox + Nav2, live dashboard) · [LiDAR Obstacle Avoidance](https://github.com/Zeyad-Tantawy1/ROS2-LiDAR-Obstacle-Avoidance-Robot) (Gazebo Harmonic, URDF/Xacro) · [Smart Turtle Controller](https://github.com/Zeyad-Tantawy1/ROS2-Smart-Turtle-Controller) (ROS 2 fundamentals) |
 | 🔌 **Embedded** | [Smart Home](https://github.com/Zeyad-Tantawy1/Smart-Home-Automation) (ATmega32, MCAL/HAL/APP) · [AVR Stopwatch](https://github.com/Zeyad-Tantawy1/AVR-Stopwatch-with-7-Segment-Display) (interrupt-driven, 6-digit multiplexing) |
 | 🌐 **Web** | [EgyptExploreHub](https://github.com/Zeyad-Tantawy1/Tour-Guide-Web-App) (Node.js, MongoDB, JWT) · [Clinical Note Analysis](https://github.com/Zeyad-Tantawy1/Clinical_Note_Analysis) (PHP MVC + Gemini) |
 | 📊 **Internship tasks** | Prodigy InfoTech · Elevvo · Codveda: regression, classification, clustering, recommendation, CNNs |
