@@ -95,7 +95,7 @@ def art_door(x, y, w, h):
 
 def art_spam(x, y, w, h):
     bars = [("RF", 98.7, CYAN), ("SVM", 98.2, INDIGO), ("GRU", 98.2, PINK), ("LSTM", 98.1, PINK), ("NB", 95.6, MUTED)]
-    bx, by, bw = x + w / 2 - 40, y + 34, 230
+    bx, by, bw = x + w / 2 - 50, y + 34, 180
     out = [f'  <rect x="{x}" y="{y}" width="{w}" height="{h}" rx="12" fill="#020617" fill-opacity="0.6"/>',
            f'  <g transform="translate({x+60},{y+h/2-42})"><rect width="120" height="84" rx="8" fill="#0f172a" stroke="{CYAN}" stroke-width="2"/>'
            f'<path d="M0 4 L60 48 L120 4" fill="none" stroke="{CYAN}" stroke-width="2"/>'

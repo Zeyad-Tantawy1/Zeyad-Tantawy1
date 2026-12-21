@@ -5,7 +5,7 @@
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/zeyad-tantawy-6a5859314/"><img src="assets/btn-linkedin.svg" width="32%" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/zeyad-tantawy/"><img src="assets/btn-linkedin.svg" width="32%" alt="LinkedIn"/></a>
   <a href="mailto:zeyadtantawy1@gmail.com"><img src="assets/btn-email.svg" width="32%" alt="Email"/></a>
   <img src="assets/btn-location.svg" width="32%" alt="Cairo, Egypt"/>
 </p>
@@ -67,7 +67,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/zeyad-tantawy-6a5859314/"><img src="assets/btn-linkedin.svg" width="32%" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/zeyad-tantawy/"><img src="assets/btn-linkedin.svg" width="32%" alt="LinkedIn"/></a>
   <a href="mailto:zeyadtantawy1@gmail.com"><img src="assets/btn-email.svg" width="32%" alt="Email"/></a>
   <img src="assets/btn-location.svg" width="32%" alt="Cairo, Egypt"/>
 </p>
