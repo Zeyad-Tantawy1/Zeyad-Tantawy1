@@ -2,13 +2,13 @@
 
 <img src="assets/header.svg" width="100%" alt="Zeyad Tantawy — AI Engineer · Embedded Linux · Robotics"/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zeyad-tantawy-6a5859314/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zeyadtantawy1@gmail.com)
-![Location](https://img.shields.io/badge/Cairo,_Egypt-2c5364?style=for-the-badge&logo=googlemaps&logoColor=white)
-
 </div>
 
-<br/>
+<p align="center">
+  <a href="https://www.linkedin.com/in/zeyad-tantawy-6a5859314/"><img src="assets/btn-linkedin.svg" width="32%" alt="LinkedIn"/></a>
+  <a href="mailto:zeyadtantawy1@gmail.com"><img src="assets/btn-email.svg" width="32%" alt="Email"/></a>
+  <img src="assets/btn-location.svg" width="32%" alt="Cairo, Egypt"/>
+</p>
 
 <img src="assets/section-about-me.svg" width="100%" alt="About me"/>
 
@@ -16,120 +16,63 @@
 
 <img src="assets/section-featured-projects.svg" width="100%" alt="Featured projects"/>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🤖 [Autonomous Navigation with Nav2](https://github.com/Zeyad-Tantawy1/ROS2-Autonomous-Navigation-Nav2)
-<a href="https://github.com/Zeyad-Tantawy1/ROS2-Autonomous-Navigation-Nav2"><img src="https://raw.githubusercontent.com/Zeyad-Tantawy1/ROS2-Autonomous-Navigation-Nav2/main/docs/dashboard.png" width="100%"/></a>
-
-Mapped a 20 × 12 m building with **SLAM Toolbox**, then drove to goals with **Nav2 + AMCL** (3/3 reached). Built a live **Tkinter + Matplotlib dashboard**: map, path, velocities, and sending/cancelling Nav2 goals.
-
-`ROS 2 Jazzy` `Nav2` `SLAM Toolbox` `Gazebo Harmonic` `Python`
-
-</td>
-<td width="50%" valign="top">
-
-### 🛞 [LiDAR Obstacle Avoidance Robot](https://github.com/Zeyad-Tantawy1/ROS2-LiDAR-Obstacle-Avoidance-Robot)
-<a href="https://github.com/Zeyad-Tantawy1/ROS2-LiDAR-Obstacle-Avoidance-Robot"><img src="https://raw.githubusercontent.com/Zeyad-Tantawy1/ROS2-LiDAR-Obstacle-Avoidance-Robot/main/docs/autonomous_run.gif" width="100%"/></a>
-
-Differential-drive robot with a 360° LiDAR, modelled in **URDF/Xacro**, avoiding obstacles on its own. Wheel slip made odometry under-report turns by 8–12%; with sphere wheel collisions it stays within 0.28 m / 3° over 18 m.
-
-`ROS 2` `Gazebo Harmonic` `URDF/Xacro` `ros_gz_bridge`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🌡️ [IoT Monitoring — Yocto + Qt6](https://github.com/Zeyad-Tantawy1/IoT-Temperature-Monitoring-Yocto-Qt)
-<a href="https://github.com/Zeyad-Tantawy1/IoT-Temperature-Monitoring-Yocto-Qt"><img src="https://raw.githubusercontent.com/Zeyad-Tantawy1/IoT-Temperature-Monitoring-Yocto-Qt/main/docs/demo.gif" width="100%"/></a>
-
-C++ client in a **custom Yocto image on QEMU**, Qt6 server with live value, LED and history chart. TCP **and** UDP through abstract `Socket` / `Channel` classes.
-
-`C++17` `Yocto` `QEMU` `Qt6` `Sockets`
-
-</td>
-<td width="50%" valign="top">
-
-### 🚗 [Vehicle Fault Detection & Logging](https://github.com/Zeyad-Tantawy1/Vehicle-Fault-Detection-Logging-System)
-
-Two **ATmega32 ECUs**: the Control ECU reads an ultrasonic sensor and an LM35, drives two power windows with PWM and logs fault codes (**DTC P001 / P002**) in an **I2C EEPROM**. The HMI ECU shows a keypad menu on an LCD. They talk over a **checksummed UART protocol**. Tested headless on **simavr**, which exposed and helped fix a timer bug.
-
-`Embedded C` `AVR` `UART` `I2C` `PWM` `Proteus` `simavr`
-
-### 🚪 [Smart Door Recognition](https://github.com/Zeyad-Tantawy1/Smart-Door-Recognition-System)
-
-Real-time access control: **YOLOv5-face** detection, dlib alignment, face embeddings with cosine matching, access log, and a **Telegram photo alert** for unknown visitors.
-
-`Python` `YOLOv5` `dlib` `OpenCV` `Telegram API`
-
-</td>
-</tr>
-</table>
-
-<br/>
+<p align="center">
+  <a href="https://github.com/Zeyad-Tantawy1/ROS2-Autonomous-Navigation-Nav2"><img src="assets/card-nav.svg" width="49%" alt="Autonomous Navigation with Nav2"/></a>
+  <a href="https://github.com/Zeyad-Tantawy1/ROS2-LiDAR-Obstacle-Avoidance-Robot"><img src="assets/card-lidar.svg" width="49%" alt="LiDAR Obstacle Avoidance Robot"/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Zeyad-Tantawy1/IoT-Temperature-Monitoring-Yocto-Qt"><img src="assets/card-iot.svg" width="49%" alt="IoT Monitoring - Yocto + Qt6"/></a>
+  <a href="https://github.com/Zeyad-Tantawy1/Vehicle-Fault-Detection-Logging-System"><img src="assets/card-vfd.svg" width="49%" alt="Vehicle Fault Detection & Logging"/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Zeyad-Tantawy1/Smart-Door-Recognition-System"><img src="assets/card-door.svg" width="49%" alt="Smart Door Recognition"/></a>
+  <a href="https://github.com/Zeyad-Tantawy1/English-Arabic-Email-Spam-Detection"><img src="assets/card-spam.svg" width="49%" alt="English & Arabic Spam Detection"/></a>
+</p>
 
 <img src="assets/section-more-projects.svg" width="100%" alt="More projects"/>
 
-| Area | Projects |
-|---|---|
-| 🧠 **AI / ML** | [English & Arabic Email Spam Detection](https://github.com/Zeyad-Tantawy1/English-Arabic-Email-Spam-Detection) — 193K emails, up to 98.8% · [Heart Disease Pipeline](https://github.com/Zeyad-Tantawy1/Heart-Disease-ML-Pipeline-Prediction-Clustering-Visualization) — tuned RF (AUC 0.85) + Streamlit app · [Digital Rock Classification](https://github.com/Zeyad-Tantawy1/Digital_Rock_segmentation) — 53 rock types · [Healthcare Test Classifier](https://github.com/Zeyad-Tantawy1/Healthcare-test-results-classification-using-Machine-Learning) — PSO-tuned SVM · [Hand Gesture CNN](https://github.com/Zeyad-Tantawy1/Hand-Gesture-Recognition) — 99.1% · [Credit Approval with a Genetic Algorithm](https://github.com/Zeyad-Tantawy1/Credit-Card-Approval-Genetic-Algorithm) · [Movie Recommender](https://github.com/Zeyad-Tantawy1/Movie-Recommendation-System) |
-| 🔌 **Embedded** | [Smart Home Automation](https://github.com/Zeyad-Tantawy1/Smart-Home-Automation) — ATmega32, MCAL/HAL/APP layers · [AVR Stopwatch](https://github.com/Zeyad-Tantawy1/AVR-Stopwatch-with-7-Segment-Display) — interrupt-driven, 6-digit multiplexing |
-| 🦾 **Robotics** | [Smart Turtle Controller](https://github.com/Zeyad-Tantawy1/ROS2-Smart-Turtle-Controller) — ROS 2 messages, parameters, services |
-| 🌐 **Web** | [EgyptExploreHub](https://github.com/Zeyad-Tantawy1/Tour-Guide-Web-App) — Node.js, MongoDB, JWT · [Clinical Note Analysis](https://github.com/Zeyad-Tantawy1/Clinical_Note_Analysis) — PHP MVC + Gemini |
-| 📊 **Internship tasks** | Regression, classification, clustering, recommendation and CNN projects from **Elevvo**, **Prodigy InfoTech** and **Codveda** |
-
-<br/>
+<p align="center">
+  <a href="https://github.com/Zeyad-Tantawy1/Heart-Disease-ML-Pipeline-Prediction-Clustering-Visualization"><img src="assets/mini-heart.svg" width="32%" alt="Heart Disease Pipeline"/></a>
+  <a href="https://github.com/Zeyad-Tantawy1/Digital_Rock_segmentation"><img src="assets/mini-rock.svg" width="32%" alt="Digital Rock Classification"/></a>
+  <a href="https://github.com/Zeyad-Tantawy1/Hand-Gesture-Recognition"><img src="assets/mini-gesture.svg" width="32%" alt="Hand Gesture CNN"/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Zeyad-Tantawy1/Healthcare-test-results-classification-using-Machine-Learning"><img src="assets/mini-health.svg" width="32%" alt="Healthcare Test Classifier"/></a>
+  <a href="https://github.com/Zeyad-Tantawy1/Credit-Card-Approval-Genetic-Algorithm"><img src="assets/mini-credit.svg" width="32%" alt="Credit Approval with a Genetic Algorithm"/></a>
+  <a href="https://github.com/Zeyad-Tantawy1/Movie-Recommendation-System"><img src="assets/mini-movie.svg" width="32%" alt="Movie Recommender"/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Zeyad-Tantawy1/Smart-Home-Automation"><img src="assets/mini-home.svg" width="32%" alt="Smart Home Automation"/></a>
+  <a href="https://github.com/Zeyad-Tantawy1/AVR-Stopwatch-with-7-Segment-Display"><img src="assets/mini-watch.svg" width="32%" alt="AVR Stopwatch"/></a>
+  <a href="https://github.com/Zeyad-Tantawy1/ROS2-Smart-Turtle-Controller"><img src="assets/mini-turtle.svg" width="32%" alt="Smart Turtle Controller"/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Zeyad-Tantawy1/Tour-Guide-Web-App"><img src="assets/mini-tour.svg" width="32%" alt="EgyptExploreHub"/></a>
+  <a href="https://github.com/Zeyad-Tantawy1/Clinical_Note_Analysis"><img src="assets/mini-clinic.svg" width="32%" alt="Clinical Note Analysis"/></a>
+  <a href="https://github.com/Zeyad-Tantawy1?tab=repositories"><img src="assets/mini-intern.svg" width="32%" alt="Internship tasks"/></a>
+</p>
 
 <img src="assets/section-tech-stack.svg" width="100%" alt="Tech stack"/>
 
-<div align="center">
-
-**Languages**<br/>
-<img src="https://skillicons.dev/icons?i=py,c,cpp,cs,java,dart,bash&perline=7" />
-
-**AI / ML**<br/>
-<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,opencv,pytorch&perline=7" />
-
-**Embedded & Linux**<br/>
-<img src="https://skillicons.dev/icons?i=linux,ubuntu,raspberrypi,arduino,cmake,qt&perline=7" />
-<br/>
-![Yocto](https://img.shields.io/badge/Yocto_Project-4E9D2D?style=flat-square) ![QEMU](https://img.shields.io/badge/QEMU-FF6600?style=flat-square&logo=qemu&logoColor=white) ![AVR](https://img.shields.io/badge/AVR_ATmega32-EF2B2D?style=flat-square) ![Protocols](https://img.shields.io/badge/UART_·_SPI_·_I2C_·_ADC_·_PWM-555?style=flat-square)
-
-**Robotics**<br/>
-<img src="https://skillicons.dev/icons?i=ros&perline=7" />
-<br/>
-![ROS 2 Jazzy](https://img.shields.io/badge/ROS_2-Jazzy-22314E?style=flat-square&logo=ros&logoColor=white) ![Gazebo](https://img.shields.io/badge/Gazebo-Harmonic-F58113?style=flat-square) ![Nav2](https://img.shields.io/badge/Nav2_·_SLAM_Toolbox-0A66C2?style=flat-square)
-
-**Also**<br/>
-<img src="https://skillicons.dev/icons?i=git,github,unity,flutter,nodejs,mongodb,mysql&perline=7" />
-
-</div>
-
-<br/>
+<img src="assets/tech.svg" width="100%" alt="Languages: Python, C, C++, C#, Java, Dart, Bash. AI/ML: TensorFlow, scikit-learn, OpenCV, PyTorch, YOLOv5. Embedded & Linux: Linux, Ubuntu, Raspberry Pi, Arduino, CMake, Qt, Yocto, QEMU, AVR. Robotics: ROS 2, Nav2, SLAM Toolbox, Gazebo. Also: Git, GitHub, Unity, Flutter, Node.js, MongoDB, MySQL."/>
 
 <img src="assets/section-journey.svg" width="100%" alt="Journey"/>
 
 <img src="assets/journey.svg" width="100%" alt="2025: ML internships (Elevvo, Prodigy, Codveda), EGPC, Embedded Systems program. 2026: Cisco, Embedded Linux Diploma, B.Sc. graduate, ROS 2 & Robotics Diploma. Next: Edge AI."/>
 
-<br/>
-
 <img src="assets/section-contributions.svg" width="100%" alt="Contributions"/>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Zeyad-Tantawy1/Zeyad-Tantawy1/output/github-snake-dark.svg" width="100%" alt="Snake eating my contribution graph"/>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/zeyad-tantawy-6a5859314/"><img src="assets/btn-linkedin.svg" width="32%" alt="LinkedIn"/></a>
+  <a href="mailto:zeyadtantawy1@gmail.com"><img src="assets/btn-email.svg" width="32%" alt="Email"/></a>
+  <img src="assets/btn-location.svg" width="32%" alt="Cairo, Egypt"/>
+</p>
+
 <div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zeyad-Tantawy1/Zeyad-Tantawy1/output/github-snake-dark.svg"/>
-  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/Zeyad-Tantawy1/Zeyad-Tantawy1/output/github-snake.svg"/>
-</picture>
-</div>
-
-<br/>
-
-<div align="center">
-
-**Let's build something intelligent that runs on real hardware.** 🤝<br/>
-[LinkedIn](https://www.linkedin.com/in/zeyad-tantawy-6a5859314/) · [Email](mailto:zeyadtantawy1@gmail.com)
 
 <img src="assets/footer.svg" width="100%" alt="Thanks for visiting"/>
 

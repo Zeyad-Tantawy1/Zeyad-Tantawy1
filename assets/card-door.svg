@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="580" height="470" viewBox="0 0 580 470" role="img" aria-label="Smart Door Recognition">
+  <defs>
+    <linearGradient id="bgdoor" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b16"/><stop offset="0.55" stop-color="#0d1630"/><stop offset="1" stop-color="#121a3a"/>
+    </linearGradient>
+    <linearGradient id="grdoor" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="0.5" stop-color="#818cf8"/><stop offset="1" stop-color="#e879f9"/>
+    </linearGradient>
+    <pattern id="dtdoor" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#94a3b8" fill-opacity="0.12"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="578" height="468" rx="18" fill="url(#bgdoor)" stroke="#34d399" stroke-opacity="0.35"/>
+  <rect x="1" y="1" width="578" height="468" rx="18" fill="url(#dtdoor)"/>
+  <g>
+    <rect x="20" y="20" width="540" height="250" rx="12" fill="#020617" fill-opacity="0.6"/>
+    <circle cx="290.0" cy="137.0" r="46" fill="none" stroke="#94a3b8" stroke-opacity="0.5" stroke-width="2"/>
+    <circle cx="274.0" cy="129.0" r="4" fill="#94a3b8"/><circle cx="306.0" cy="129.0" r="4" fill="#94a3b8"/>
+    <path d="M 274.0 155.0 Q 290.0 167.0 306.0 155.0" fill="none" stroke="#94a3b8" stroke-width="2"/>
+    <rect x="224.0" y="71.0" width="132" height="132" rx="6" fill="none" stroke="#34d399" stroke-width="2.5"/>
+    <rect x="224.0" y="49.0" width="150" height="22" rx="4" fill="#34d399"/>
+    <text x="230.0" y="65.0" font-family="'Fira Code','JetBrains Mono',Consolas,monospace" font-size="12" font-weight="700" fill="#022c22">known · 0.97</text>
+    <rect x="224.0" y="71.0" width="132" height="3" fill="#34d399" opacity="0.8"><animate attributeName="y" values="71.0;200.0;71.0" dur="2.4s" repeatCount="indefinite"/></rect>
+    <g transform="translate(420.0,175.0)">
+      <rect x="-50" y="-20" width="100" height="40" rx="10" fill="#0f172a" stroke="#22d3ee"/>
+      <text x="0" y="5" text-anchor="middle" font-family="'Fira Code','JetBrains Mono',Consolas,monospace" font-size="12" fill="#22d3ee">Telegram ✉</text>
+      <animateTransform attributeName="transform" type="translate" values="420.0,175.0;420.0,169.0;420.0,175.0" dur="2s" repeatCount="indefinite"/>
+    </g>
+    <text x="150.0" y="185.0" text-anchor="middle" font-family="'Fira Code','JetBrains Mono',Consolas,monospace" font-size="12" fill="#64748b">YOLOv5-face</text>
+  </g>
+  <rect x="32" y="32" width="176" height="24" rx="12" fill="#020617" fill-opacity="0.85" stroke="#34d399"/>
+  <text x="120" y="48" text-anchor="middle" font-family="'Fira Code','JetBrains Mono',Consolas,monospace" font-size="11.5" font-weight="700" letter-spacing="1" fill="#34d399">AI · COMPUTER VISION</text>
+  <text x="24" y="310" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="23" font-weight="800" fill="url(#grdoor)">Smart Door Recognition</text>
+  <text x="24" y="340" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="15" fill="#cbd5e1">YOLOv5-face detection, dlib alignment, embedding matching.</text>
+  <text x="24" y="364" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="15" fill="#cbd5e1">Access log + Telegram photo alert for unknown visitors.</text>
+  <rect x="24.0" y="408" width="66.6" height="26" rx="13" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.45"/>
+  <text x="57.3" y="425.5" text-anchor="middle" font-family="'Fira Code','JetBrains Mono',Consolas,monospace" font-size="12" fill="#34d399">Python</text>
+  <rect x="98.6" y="408" width="66.6" height="26" rx="13" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.45"/>
+  <text x="132.0" y="425.5" text-anchor="middle" font-family="'Fira Code','JetBrains Mono',Consolas,monospace" font-size="12" fill="#34d399">YOLOv5</text>
+  <rect x="173.3" y="408" width="51.8" height="26" rx="13" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.45"/>
+  <text x="199.2" y="425.5" text-anchor="middle" font-family="'Fira Code','JetBrains Mono',Consolas,monospace" font-size="12" fill="#34d399">dlib</text>
+  <rect x="233.0" y="408" width="66.6" height="26" rx="13" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.45"/>
+  <text x="266.4" y="425.5" text-anchor="middle" font-family="'Fira Code','JetBrains Mono',Consolas,monospace" font-size="12" fill="#34d399">OpenCV</text>
+  <rect x="307.7" y="408" width="81.5" height="26" rx="13" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.45"/>
+  <text x="348.4" y="425.5" text-anchor="middle" font-family="'Fira Code','JetBrains Mono',Consolas,monospace" font-size="12" fill="#34d399">Telegram</text>
+  <text x="556" y="446" text-anchor="end" font-family="'Fira Code','JetBrains Mono',Consolas,monospace" font-size="13" fill="#34d399">view repo →<animate attributeName="opacity" values="1;0.45;1" dur="2.2s" repeatCount="indefinite"/></text>
+</svg>

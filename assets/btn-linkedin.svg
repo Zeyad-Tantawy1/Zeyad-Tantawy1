@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300" height="64" viewBox="0 0 300 64" role="img" aria-label="LinkedIn">
+  <defs>
+    <linearGradient id="bgli" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b16"/><stop offset="0.55" stop-color="#0d1630"/><stop offset="1" stop-color="#121a3a"/>
+    </linearGradient>
+    <linearGradient id="grli" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="0.5" stop-color="#818cf8"/><stop offset="1" stop-color="#e879f9"/>
+    </linearGradient>
+    <pattern id="dtli" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#94a3b8" fill-opacity="0.12"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="298" height="62" rx="18" fill="url(#bgli)" stroke="#38bdf8" stroke-opacity="0.35"/>
+  <rect x="1" y="1" width="298" height="62" rx="18" fill="url(#dtli)"/>
+  <circle cx="34" cy="32" r="18" fill="#38bdf8" fill-opacity="0.15" stroke="#38bdf8"/>
+  <path d="M5 9h3v10H5zM6.5 4a1.75 1.75 0 110 3.5 1.75 1.75 0 010-3.5zM10 9h2.9v1.4h.04c.4-.76 1.38-1.56 2.84-1.56 3.04 0 3.6 2 3.6 4.6V19h-3v-4.9c0-1.17-.02-2.68-1.63-2.68-1.64 0-1.89 1.28-1.89 2.6V19H10z" fill="#38bdf8" transform="translate(22,20) scale(1)"/>
+  <text x="66" y="29" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="800" fill="#e2e8f0">LinkedIn</text>
+  <text x="66" y="48" font-family="'Fira Code','JetBrains Mono',Consolas,monospace" font-size="11.5" fill="#94a3b8">zeyad-tantawy</text>
+  <text x="280" y="38" text-anchor="end" font-family="'Fira Code','JetBrains Mono',Consolas,monospace" font-size="16" fill="#38bdf8">→<animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/></text>
+</svg>
