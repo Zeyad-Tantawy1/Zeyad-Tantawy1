@@ -189,6 +189,7 @@ def button(key, label, sub, color, icon_path):
 
 ICON_IN = "M5 9h3v10H5zM6.5 4a1.75 1.75 0 110 3.5 1.75 1.75 0 010-3.5zM10 9h2.9v1.4h.04c.4-.76 1.38-1.56 2.84-1.56 3.04 0 3.6 2 3.6 4.6V19h-3v-4.9c0-1.17-.02-2.68-1.63-2.68-1.64 0-1.89 1.28-1.89 2.6V19H10z"
 ICON_MAIL = "M3 6h18v12H3zM3 6l9 7 9-7"
+ICON_WEB = "M12 2a10 10 0 100 20 10 10 0 000-20zm6.9 6h-2.95a15.6 15.6 0 00-1.38-3.56A8.03 8.03 0 0118.9 8zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14a7.8 7.8 0 010-4h3.38a16.5 16.5 0 000 4zm.84 2h2.95c.32 1.25.78 2.45 1.38 3.56A8 8 0 015.1 16zm2.95-8H5.1a8 8 0 014.33-3.56C8.83 5.55 8.37 6.75 8.05 8zM12 19.96A14.1 14.1 0 0110.09 16h3.82A14.1 14.1 0 0112 19.96zM14.34 14H9.66a14.7 14.7 0 010-4h4.68a14.7 14.7 0 010 4zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 01-4.33 3.56zM16.36 14a16.5 16.5 0 000-4h3.38a7.8 7.8 0 010 4z"
 ICON_PIN = "M12 2a7 7 0 00-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 00-7-7zm0 9.5A2.5 2.5 0 1112 6.5a2.5 2.5 0 010 5z"
 
 FEATURED = [
@@ -242,4 +243,5 @@ if __name__ == "__main__":
     open(os.path.join(HERE, "btn-linkedin.svg"), "w").write(button("li", "LinkedIn", "zeyad-tantawy", "#38bdf8", ICON_IN))
     open(os.path.join(HERE, "btn-email.svg"), "w").write(button("em", "Email", "zeyadtantawy1@gmail.com", PINK, ICON_MAIL))
     open(os.path.join(HERE, "btn-location.svg"), "w").write(button("lo", "Cairo, Egypt", "open to opportunities", GREEN, ICON_PIN))
+    open(os.path.join(HERE, "btn-portfolio.svg"), "w").write(button("pf", "Portfolio", "zeyad-tantawy1.github.io", CYAN, ICON_WEB))
     print("generated", len(FEATURED), "cards,", len(MINI), "mini cards, tech, 3 buttons")
