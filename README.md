@@ -144,6 +144,17 @@ next  ▸ Edge AI: running trained models on embedded Linux and robots
 
 ---
 
+## 🐍 Contributions
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zeyad-Tantawy1/Zeyad-Tantawy1/output/github-snake-dark.svg"/>
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/Zeyad-Tantawy1/Zeyad-Tantawy1/output/github-snake.svg"/>
+</picture>
+</div>
+
+---
+
 <div align="center">
 
 **Let's build something intelligent that runs on real hardware.** 🤝<br/>
