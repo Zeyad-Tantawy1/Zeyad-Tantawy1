@@ -8,33 +8,13 @@
 
 </div>
 
----
+<br/>
 
-## 👋 About me
+<img src="assets/section-about-me.svg" width="100%" alt="About me"/>
 
-```c
-/* zeyad.h */
-#define NAME      "Zeyad Ashraf Tantawy"
-#define DEGREE    "B.Sc. Computer Science, AI major (MIU, 2026)"
-#define BASED_IN  "Cairo, Egypt"
+<img src="assets/about.svg" width="100%" alt="Education: B.Sc. Computer Science (AI), MIU 2026. Diplomas: ROS 2 & Robotics, Embedded Linux; Embedded Systems program; Cisco Network Security. Experience: ML intern at Elevvo, Prodigy InfoTech, Codveda; Field Technical Support intern at EGPC."/>
 
-const char *builds[] = {
-    "machine learning & computer vision models",
-    "embedded Linux images with Yocto, and C++/Qt6 apps on top",
-    "bare-metal firmware for AVR microcontrollers",
-    "autonomous robots with ROS 2, SLAM and Nav2",
-};
-
-const char *goal = "run intelligent models on real, resource-constrained hardware";
-```
-
-🎓 **Diplomas:** ROS 2 & Robotics · Embedded Linux (Engineers Syndicate accredited) · Embedded Systems — *Edges for Training*
-💼 **Internships:** Machine Learning at **Elevvo**, **Prodigy InfoTech** and **Codveda** · Field Technical Support at **EGPC**
-🔐 **Certified:** Cisco Network Security
-
----
-
-## 🚀 Featured projects
+<img src="assets/section-featured-projects.svg" width="100%" alt="Featured projects"/>
 
 <table>
 <tr>
@@ -88,9 +68,9 @@ Real-time access control: **YOLOv5-face** detection, dlib alignment, face embedd
 </tr>
 </table>
 
----
+<br/>
 
-## 🗂️ More projects
+<img src="assets/section-more-projects.svg" width="100%" alt="More projects"/>
 
 | Area | Projects |
 |---|---|
@@ -100,9 +80,9 @@ Real-time access control: **YOLOv5-face** detection, dlib alignment, face embedd
 | 🌐 **Web** | [EgyptExploreHub](https://github.com/Zeyad-Tantawy1/Tour-Guide-Web-App) — Node.js, MongoDB, JWT · [Clinical Note Analysis](https://github.com/Zeyad-Tantawy1/Clinical_Note_Analysis) — PHP MVC + Gemini |
 | 📊 **Internship tasks** | Regression, classification, clustering, recommendation and CNN projects from **Elevvo**, **Prodigy InfoTech** and **Codveda** |
 
----
+<br/>
 
-## 🛠️ Tech stack
+<img src="assets/section-tech-stack.svg" width="100%" alt="Tech stack"/>
 
 <div align="center">
 
@@ -127,24 +107,15 @@ Real-time access control: **YOLOv5-face** detection, dlib alignment, face embedd
 
 </div>
 
----
+<br/>
 
-## 🛤️ Journey
+<img src="assets/section-journey.svg" width="100%" alt="Journey"/>
 
-```
-2025  ▸ ML internships — Elevvo · Prodigy InfoTech · Codveda
-      ▸ Field Technical Support Intern — EGPC
-      ▸ Embedded Systems Training Program — Edges for Training
-2026  ▸ Cisco Network Security certification
-      ▸ Embedded Linux Diploma (Engineers Syndicate accredited) — Edges for Training
-      ▸ B.Sc. Computer Science, AI major — Misr International University
-      ▸ ROS 2 & Robotics Diploma — Edges for Training
-next  ▸ Edge AI: running trained models on embedded Linux and robots
-```
+<img src="assets/journey.svg" width="100%" alt="2025: ML internships (Elevvo, Prodigy, Codveda), EGPC, Embedded Systems program. 2026: Cisco, Embedded Linux Diploma, B.Sc. graduate, ROS 2 & Robotics Diploma. Next: Edge AI."/>
 
----
+<br/>
 
-## 🐍 Contributions
+<img src="assets/section-contributions.svg" width="100%" alt="Contributions"/>
 
 <div align="center">
 <picture>
@@ -153,7 +124,7 @@ next  ▸ Edge AI: running trained models on embedded Linux and robots
 </picture>
 </div>
 
----
+<br/>
 
 <div align="center">
 

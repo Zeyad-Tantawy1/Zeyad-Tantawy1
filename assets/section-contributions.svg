@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="72" viewBox="0 0 1200 72" role="img" aria-label="CONTRIBUTIONS">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b16"/><stop offset="0.55" stop-color="#0d1630"/><stop offset="1" stop-color="#121a3a"/>
+    </linearGradient>
+    <linearGradient id="grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="0.5" stop-color="#818cf8"/><stop offset="1" stop-color="#e879f9"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#94a3b8" fill-opacity="0.12"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="1198" height="70" rx="18" fill="url(#bg)" stroke="#334155" stroke-opacity="0.8"/>
+  <rect x="1" y="1" width="1198" height="70" rx="18" fill="url(#dots)"/>
+  <text x="34" y="46" font-family="'Fira Code','JetBrains Mono',Consolas,monospace" font-size="16" fill="#64748b">06</text>
+  <text x="72" y="47" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="26" font-weight="800" fill="url(#grad)" letter-spacing="2">CONTRIBUTIONS</text>
+  <path id="line" d="M 321.5 36 H 1050 L 1075 22 H 1160" fill="none" stroke="#334155" stroke-width="2"/>
+  <circle cx="1160" cy="22" r="5" fill="#0f172a" stroke="#34d399" stroke-width="2">
+    <animate attributeName="stroke-opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="4" fill="#34d399"><animateMotion dur="3.2s" repeatCount="indefinite"><mpath href="#line"/></animateMotion></circle>
+  <circle r="3" fill="#34d399" opacity="0.6"><animateMotion dur="3.2s" begin="1.6s" repeatCount="indefinite"><mpath href="#line"/></animateMotion></circle>
+</svg>

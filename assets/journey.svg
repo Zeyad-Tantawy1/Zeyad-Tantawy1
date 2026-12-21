@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Journey timeline">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b16"/><stop offset="0.55" stop-color="#0d1630"/><stop offset="1" stop-color="#121a3a"/>
+    </linearGradient>
+    <linearGradient id="grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="0.5" stop-color="#818cf8"/><stop offset="1" stop-color="#e879f9"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#94a3b8" fill-opacity="0.12"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="1198" height="298" rx="18" fill="url(#bg)" stroke="#334155" stroke-opacity="0.8"/>
+  <rect x="1" y="1" width="1198" height="298" rx="18" fill="url(#dots)"/>
+  <path id="track" d="M 118 150 H 1082" stroke="#334155" stroke-width="3" fill="none"/>
+  <path d="M 118 150 H 1082" stroke="url(#grad)" stroke-width="3" fill="none" stroke-dasharray="964" stroke-dashoffset="964"><animate attributeName="stroke-dashoffset" values="964;0;0" keyTimes="0;0.85;1" dur="8.0s" repeatCount="indefinite"/></path>
+  <circle r="6" fill="#fff"><animateMotion dur="8.0s" keyPoints="0;1;1" keyTimes="0;0.85;1" calcMode="linear" repeatCount="indefinite"><mpath href="#track"/></animateMotion></circle>
+  <line x1="118.0" y1="150" x2="118.0" y2="126" stroke="#22d3ee" stroke-opacity="0.5"/>
+  <circle cx="118.0" cy="150" r="11" fill="#0f172a" stroke="#22d3ee" stroke-width="2.5"/>
+  <circle cx="118.0" cy="150" r="5" fill="#22d3ee" opacity="0.25"><animate attributeName="opacity" values="0.25;0.25;1;1;0.25" keyTimes="0;0.000;0.020;0.97;1" dur="8.0s" repeatCount="indefinite"/><animate attributeName="r" values="5;5;8;5;5" keyTimes="0;0.000;0.030;0.97;1" dur="8.0s" repeatCount="indefinite"/></circle>
+  <text x="118.0" y="66" text-anchor="middle" font-family="'Fira Code','JetBrains Mono',Consolas,monospace" font-size="12" fill="#22d3ee" letter-spacing="2" font-weight="700">2025</text>
+  <text x="118.0" y="88" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="700" fill="#e2e8f0">ML internships</text>
+  <text x="118.0" y="108" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="12.5" fill="#94a3b8">Elevvo · Prodigy · Codveda</text>
+  <line x1="255.71428571428572" y1="150" x2="255.71428571428572" y2="174" stroke="#22d3ee" stroke-opacity="0.5"/>
+  <circle cx="255.71428571428572" cy="150" r="11" fill="#0f172a" stroke="#22d3ee" stroke-width="2.5"/>
+  <circle cx="255.71428571428572" cy="150" r="5" fill="#22d3ee" opacity="0.25"><animate attributeName="opacity" values="0.25;0.25;1;1;0.25" keyTimes="0;0.121;0.141;0.97;1" dur="8.0s" repeatCount="indefinite"/><animate attributeName="r" values="5;5;8;5;5" keyTimes="0;0.121;0.151;0.97;1" dur="8.0s" repeatCount="indefinite"/></circle>
+  <text x="255.71428571428572" y="178" text-anchor="middle" font-family="'Fira Code','JetBrains Mono',Consolas,monospace" font-size="12" fill="#22d3ee" letter-spacing="2" font-weight="700">2025</text>
+  <text x="255.71428571428572" y="200" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="700" fill="#e2e8f0">EGPC</text>
+  <text x="255.71428571428572" y="220" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="12.5" fill="#94a3b8">Field technical support</text>
+  <line x1="393.42857142857144" y1="150" x2="393.42857142857144" y2="126" stroke="#22d3ee" stroke-opacity="0.5"/>
+  <circle cx="393.42857142857144" cy="150" r="11" fill="#0f172a" stroke="#22d3ee" stroke-width="2.5"/>
+  <circle cx="393.42857142857144" cy="150" r="5" fill="#22d3ee" opacity="0.25"><animate attributeName="opacity" values="0.25;0.25;1;1;0.25" keyTimes="0;0.243;0.263;0.97;1" dur="8.0s" repeatCount="indefinite"/><animate attributeName="r" values="5;5;8;5;5" keyTimes="0;0.243;0.273;0.97;1" dur="8.0s" repeatCount="indefinite"/></circle>
+  <text x="393.42857142857144" y="66" text-anchor="middle" font-family="'Fira Code','JetBrains Mono',Consolas,monospace" font-size="12" fill="#22d3ee" letter-spacing="2" font-weight="700">2025</text>
+  <text x="393.42857142857144" y="88" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="700" fill="#e2e8f0">Embedded Systems</text>
+  <text x="393.42857142857144" y="108" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="12.5" fill="#94a3b8">Edges for Training</text>
+  <line x1="531.1428571428571" y1="150" x2="531.1428571428571" y2="174" stroke="#818cf8" stroke-opacity="0.5"/>
+  <circle cx="531.1428571428571" cy="150" r="11" fill="#0f172a" stroke="#818cf8" stroke-width="2.5"/>
+  <circle cx="531.1428571428571" cy="150" r="5" fill="#818cf8" opacity="0.25"><animate attributeName="opacity" values="0.25;0.25;1;1;0.25" keyTimes="0;0.364;0.384;0.97;1" dur="8.0s" repeatCount="indefinite"/><animate attributeName="r" values="5;5;8;5;5" keyTimes="0;0.364;0.394;0.97;1" dur="8.0s" repeatCount="indefinite"/></circle>
+  <text x="531.1428571428571" y="178" text-anchor="middle" font-family="'Fira Code','JetBrains Mono',Consolas,monospace" font-size="12" fill="#818cf8" letter-spacing="2" font-weight="700">2026</text>
+  <text x="531.1428571428571" y="200" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="700" fill="#e2e8f0">Cisco</text>
+  <text x="531.1428571428571" y="220" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="12.5" fill="#94a3b8">Network Security</text>
+  <line x1="668.8571428571429" y1="150" x2="668.8571428571429" y2="126" stroke="#818cf8" stroke-opacity="0.5"/>
+  <circle cx="668.8571428571429" cy="150" r="11" fill="#0f172a" stroke="#818cf8" stroke-width="2.5"/>
+  <circle cx="668.8571428571429" cy="150" r="5" fill="#818cf8" opacity="0.25"><animate attributeName="opacity" values="0.25;0.25;1;1;0.25" keyTimes="0;0.486;0.506;0.97;1" dur="8.0s" repeatCount="indefinite"/><animate attributeName="r" values="5;5;8;5;5" keyTimes="0;0.486;0.516;0.97;1" dur="8.0s" repeatCount="indefinite"/></circle>
+  <text x="668.8571428571429" y="66" text-anchor="middle" font-family="'Fira Code','JetBrains Mono',Consolas,monospace" font-size="12" fill="#818cf8" letter-spacing="2" font-weight="700">2026</text>
+  <text x="668.8571428571429" y="88" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="700" fill="#e2e8f0">Embedded Linux</text>
+  <text x="668.8571428571429" y="108" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="12.5" fill="#94a3b8">Diploma · accredited</text>
+  <line x1="806.5714285714287" y1="150" x2="806.5714285714287" y2="174" stroke="#818cf8" stroke-opacity="0.5"/>
+  <circle cx="806.5714285714287" cy="150" r="11" fill="#0f172a" stroke="#818cf8" stroke-width="2.5"/>
+  <circle cx="806.5714285714287" cy="150" r="5" fill="#818cf8" opacity="0.25"><animate attributeName="opacity" values="0.25;0.25;1;1;0.25" keyTimes="0;0.607;0.627;0.97;1" dur="8.0s" repeatCount="indefinite"/><animate attributeName="r" values="5;5;8;5;5" keyTimes="0;0.607;0.637;0.97;1" dur="8.0s" repeatCount="indefinite"/></circle>
+  <text x="806.5714285714287" y="178" text-anchor="middle" font-family="'Fira Code','JetBrains Mono',Consolas,monospace" font-size="12" fill="#818cf8" letter-spacing="2" font-weight="700">2026</text>
+  <text x="806.5714285714287" y="200" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="700" fill="#e2e8f0">B.Sc. graduate</text>
+  <text x="806.5714285714287" y="220" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="12.5" fill="#94a3b8">CS (AI) · MIU</text>
+  <line x1="944.2857142857143" y1="150" x2="944.2857142857143" y2="126" stroke="#e879f9" stroke-opacity="0.5"/>
+  <circle cx="944.2857142857143" cy="150" r="11" fill="#0f172a" stroke="#e879f9" stroke-width="2.5"/>
+  <circle cx="944.2857142857143" cy="150" r="5" fill="#e879f9" opacity="0.25"><animate attributeName="opacity" values="0.25;0.25;1;1;0.25" keyTimes="0;0.729;0.749;0.97;1" dur="8.0s" repeatCount="indefinite"/><animate attributeName="r" values="5;5;8;5;5" keyTimes="0;0.729;0.759;0.97;1" dur="8.0s" repeatCount="indefinite"/></circle>
+  <text x="944.2857142857143" y="66" text-anchor="middle" font-family="'Fira Code','JetBrains Mono',Consolas,monospace" font-size="12" fill="#e879f9" letter-spacing="2" font-weight="700">2026</text>
+  <text x="944.2857142857143" y="88" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="700" fill="#e2e8f0">ROS 2 &amp; Robotics</text>
+  <text x="944.2857142857143" y="108" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="12.5" fill="#94a3b8">Diploma</text>
+  <line x1="1082.0" y1="150" x2="1082.0" y2="174" stroke="#34d399" stroke-opacity="0.5"/>
+  <circle cx="1082.0" cy="150" r="11" fill="#0f172a" stroke="#34d399" stroke-width="2.5"/>
+  <circle cx="1082.0" cy="150" r="5" fill="#34d399" opacity="0.25"><animate attributeName="opacity" values="0.25;0.25;1;1;0.25" keyTimes="0;0.850;0.870;0.97;1" dur="8.0s" repeatCount="indefinite"/><animate attributeName="r" values="5;5;8;5;5" keyTimes="0;0.850;0.880;0.97;1" dur="8.0s" repeatCount="indefinite"/></circle>
+  <text x="1082.0" y="178" text-anchor="middle" font-family="'Fira Code','JetBrains Mono',Consolas,monospace" font-size="12" fill="#34d399" letter-spacing="2" font-weight="700">NEXT</text>
+  <text x="1082.0" y="200" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="700" fill="#e2e8f0">Edge AI</text>
+  <text x="1082.0" y="220" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="12.5" fill="#94a3b8">AI on embedded &amp; robots</text>
+</svg>
